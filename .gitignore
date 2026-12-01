@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+*.pem
+*.key
+
+# Temporary files
+*.log
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Power BI temporary files
+*.tmp
